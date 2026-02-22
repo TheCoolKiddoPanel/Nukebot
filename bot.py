@@ -7,7 +7,7 @@ import random
 import time
 
 # --- CONFIGURE THESE ---
-BOT_TOKEN = "MTQ3NTIwMjcwNDQyMTgxODQ2OQ.Ggx4iZ.g-1WA8k_mSge5hYA_VV73PvKEUKAW5U375oypo"
+TOKEN = "MTQ3NTIwMjcwNDQyMTgxODQ2OQ.G0Iv9N.B6C2rYwp7xutE0JodcsvioOfGGbHh4s5Mxj9hs"
 PREFIX = "."
 
 # Nuke Configuration
